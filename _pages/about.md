@@ -34,8 +34,6 @@ I did my PhD at the [machine learning group](http://ml3.leuphana.de/team.html) o
 
 I work on _data-efficient machine learning_: how to train, optimise, and deploy models using less data and less compute without giving up performance or reliability. A recurrent theme in my work is _representative subset selection_ (coresets and related data summarisation ideas), methods that identify the most informative training examples or optimisation variables so that learning and decision-making become faster, cheaper, and more sustainable. I develop algorithms with statistical and geometric grounding, and I evaluate them in methodological settings (e.g., unsupervised/representation learning and probabilistic modelling) as well as in applied pipelines where computational budgets matter. Increasingly, I am interested in how data reduction can serve as a practical lever for **sustainable ML**: reducing storage, training time, and energy use, while making the modelling process easier to audit and iterate on.
 
-
 ### research interests
 
 I am interested in representative subsets and (geometric) data summarisation, unsupervised and representation learning, generative and probabilistic modelling, responsible ML (privacy, fairness, explainability), and the sustainability of machine learning.
-
